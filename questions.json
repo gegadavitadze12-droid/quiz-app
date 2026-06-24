@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Question 1?",
+    "options": ["HTML", "CSS", "SCSS", "SASS"],
+    "correct": "CSS"
+  },
+  {
+    "question": "Question 2?",
+    "options": ["JS", "TS", "Angular", "React"],
+    "correct": "TS"
+  },
+
+  {
+    "question": "Question 3?",
+    "options": ["C", "C#", "C++", "C--"],
+    "correct": "C#"
+  },
+
+  {
+    "question": "Question 4?",
+    "options": ["Rust", "Kotlin", "Go", "Python"],
+    "correct": "Rust"
+  }
+]

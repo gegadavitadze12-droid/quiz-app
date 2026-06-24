@@ -1,0 +1,114 @@
+* {
+  padding: 0;
+  margin: 0;
+
+  box-sizing: border-box;
+}
+
+:root {
+  --body-bg-color: #f0f4f8;
+
+  --primary: #3b82f6;
+  --dark: #333;
+
+  --shadow: 0 1rem 3rem rgba(0, 0, 0, 0.1);
+
+  --option-color: #eef2f5;
+  --border: 2px solid #ddd;
+
+  --button-disabled: #555;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--body-bg-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+}
+
+.container {
+  background-color: white;
+
+  width: 90%;
+  max-width: 50rem;
+
+  border-radius: 2rem;
+  box-shadow: var(--shadow);
+
+  padding: 3rem;
+
+  text-align: center;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+
+button {
+  border: none;
+  background-color: var(--dark);
+  color: #fff;
+  width: 100%;
+
+  padding-block: 1.5rem;
+  border-radius: 1.2rem;
+
+  cursor: pointer;
+
+  transition: background-color 0.3s;
+  margin-block: 2rem;
+
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  background-color: var(--button-disabled);
+}
+
+p {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+label {
+  background-color: var(--option-color);
+  font-size: 2rem;
+  padding-block: 0.75rem;
+  border-radius: 1.2rem;
+  border: var(--border);
+
+  cursor: pointer;
+
+  transition: all 0.3s;
+}
+
+label:hover {
+  border-color: var(--primary);
+}
+
+.active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+input[type="radio"] {
+  display: none;
+}
